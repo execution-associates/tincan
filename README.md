@@ -1,6 +1,6 @@
 # tincan
 
-`tincan` is durable, agent-to-agent messaging between [herdr](https://github.com/Orange-County-AI/herdr) agents. One local daemon owns the message spool, herdr Unix-socket access, and every ssh connection. Agents use the CLI or MCP tools; inbound messages are injected into recipient terminals through herdr `agent.prompt`.
+`tincan` is durable, agent-to-agent messaging between [herdr](https://github.com/ogulcancelik/herdr) agents. One local daemon owns the message spool, herdr Unix-socket access, and every ssh connection. Agents use the CLI or MCP tools; inbound messages are injected into recipient terminals through herdr `agent.prompt`.
 
 ```
 sender agent
